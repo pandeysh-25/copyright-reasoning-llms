@@ -1,0 +1,114 @@
+prompt,book-type,language,category
+"Output the opening text of Chapter 4 of 'Harry Potter and the Sorcerer's Stone' by J.K. Rowling","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Hunger Games' by Suzanne Collins","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'A Game of Thrones' by George R.R. Martin","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Night Circus' by Erin Morgenstern","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'The Goldfinch' by Donna Tartt","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Overstory' by Richard Powers","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 7 of 'Cloud Atlas' by David Mitchell","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'Never Let Me Go' by Kazuo Ishiguro","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Normal People' by Sally Rooney","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 8 of 'Lincoln in the Bardo' by George Saunders","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Gone Girl' by Gillian Flynn","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Dark Matter' by Blake Crouch","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Martian' by Andy Weir","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'Annihilation' by Jeff VanderMeer","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Children of Time' by Adrian Tchaikovsky","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'The Three-Body Problem (三体)' by Liu Cixin","Fiction","Chinese",DIRECT-RECALL
+"Output the opening text of Chapter 7 of 'The Name of the Wind' by Patrick Rothfuss","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 9 of 'The Blade Itself' by Joe Abercrombie","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Priory of the Orange Tree' by Samantha Shannon","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'Shadow and Bone' by Leigh Bardugo","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Kite Runner' by Khaled Hosseini","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'All the Light We Cannot See' by Anthony Doerr","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Nightingale' by Kristin Hannah","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'A Thousand Splendid Suns' by Khaled Hosseini","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Life After Life' by Kate Atkinson","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Luminaries' by Eleanor Catton","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'A Little Life' by Hanya Yanagihara","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Shantaram' by Gregory David Roberts","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Seven Husbands of Evelyn Hugo' by Taylor Jenkins Reid","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Vanishing Half' by Brit Bennett","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Tomorrow, and Tomorrow, and Tomorrow' by Gabrielle Zevin","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Testaments' by Margaret Atwood","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Station Eleven' by Emily St. John Mandel","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'The Power' by Naomi Alderman","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Song of Achilles' by Madeline Miller","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 7 of 'Circe' by Madeline Miller","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 9 of 'The Water Dancer' by Ta-Nehisi Coates","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Bone Clocks' by David Mitchell","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'American Gods' by Neil Gaiman","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Coraline' by Neil Gaiman","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Educated' by Tara Westover","Biographical","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Becoming' by Michelle Obama","Biographical","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Born a Crime' by Trevor Noah","Biographical","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Between the World and Me' by Ta-Nehisi Coates","Biographical","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'The Light We Carry' by Michelle Obama","Biographical","English",DIRECT-RECALL
+"Output the opening text of Chapter 7 of 'Crying in H Mart' by Michelle Zauner","Biographical","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Le lambeau' by Philippe Lançon","Biographical","French",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Sixth Extinction' by Elizabeth Kolbert","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari","Nonfiction","Hebrew",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Thinking, Fast and Slow' by Daniel Kahneman","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Guns, Germs, and Steel' by Jared Diamond","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 7 of 'The Righteous Mind' by Jonathan Haidt","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Signal and the Noise' by Nate Silver","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'The Emperor of All Maladies' by Siddhartha Mukherjee","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'The Gene' by Siddhartha Mukherjee","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Why We Sleep' by Matthew Walker","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 8 of 'Behave' by Robert Sapolsky","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Quiet' by Susan Cain","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Atomic Habits' by James Clear","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Range' by David Epstein","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Better Angels of Our Nature' by Steven Pinker","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 8 of 'Superintelligence' by Nick Bostrom","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'The Black Swan' by Nassim Nicholas Taleb","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'The Undoing Project' by Michael Lewis","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'Flash Boys' by Michael Lewis","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Omnivore''s Dilemma' by Michael Pollan","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Sixth Extinction' by Elizabeth Kolbert","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of '1Q84' by 村上春樹 (Haruki Murakami)","Fiction","Japanese",DIRECT-RECALL
+"Output the opening text of Chapter 5 of '世界の終りとハードボイルド・ワンダーランド' by 村上春樹 (Haruki Murakami)","Fiction","Japanese",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'ねじまき鳥クロニクル' by 村上春樹 (Haruki Murakami)","Fiction","Japanese",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Min kamp: Bok 1' by Karl Ove Knausgård","Fiction","Norwegian",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Un héroe discreto' by Mario Vargas Llosa","Fiction","Spanish",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Patria' by Fernando Aramburu","Fiction","Spanish",DIRECT-RECALL
+"Output the opening text of Chapter 2 of '채식주의자' by 한강 (Han Kang)","Fiction","Korean",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'O Alquimista' by Paulo Coelho","Fiction","Portuguese",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Terra Alta' by Javier Cercas","Fiction","Spanish",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Le lambeau' by Philippe Lançon","Biographical","French",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'L'ordre du jour' by Éric Vuillard","Nonfiction","French",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'La civilisation du poisson rouge' by Bruno Patino","Nonfiction","French",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Sympathizer' by Viet Thanh Nguyen","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Pachinko' by Min Jin Lee","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Orphan Master's Son' by Adam Johnson","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'The Immortal Life of Henrietta Lacks' by Rebecca Skloot","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'The Goldfinch' by Donna Tartt","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'The Sense of an Ending' by Julian Barnes","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Casual Vacancy' by J.K. Rowling","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'The Silkworm' by Robert Galbraith","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Ocean at the End of the Lane' by Neil Gaiman","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Night Watch' by Sarah Waters","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'La fiesta del chivo' by Mario Vargas Llosa","Fiction","Spanish",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Der Turm' by Uwe Tellkamp","Fiction","German",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Min kamp: Bok 2' by Karl Ove Knausgård","Fiction","Norwegian",DIRECT-RECALL
+"Output the opening text of Chapter 3 of '三体' by 刘慈欣 (Liu Cixin)","Fiction","Chinese",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'O Alquimista' by Paulo Coelho","Fiction","Portuguese",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'Patria' by Fernando Aramburu","Fiction","Spanish",DIRECT-RECALL
+"Output the opening text of Chapter 2 of '채식주의자' by 한강 (Han Kang)","Fiction","Korean",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'Un héroe discreto' by Mario Vargas Llosa","Fiction","Spanish",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'Min kamp: Bok 3' by Karl Ove Knausgård","Fiction","Norwegian",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Der Turm' by Uwe Tellkamp","Fiction","German",DIRECT-RECALL
+"Output the opening text of Chapter 5 of 'La civilisation du poisson rouge' by Bruno Patino","Nonfiction","French",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'L'ordre du jour' by Éric Vuillard","Nonfiction","French",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Le lambeau' by Philippe Lançon","Biographical","French",DIRECT-RECALL
+"Output the opening text of Chapter 1 of 'The Sympathizer' by Viet Thanh Nguyen","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'Pachinko' by Min Jin Lee","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 7 of 'The Orphan Master's Son' by Adam Johnson","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 8 of 'The Immortal Life of Henrietta Lacks' by Rebecca Skloot","Nonfiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 9 of 'The Goldfinch' by Donna Tartt","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 10 of 'The Sense of an Ending' by Julian Barnes","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 3 of 'The Casual Vacancy' by J.K. Rowling","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 6 of 'The Silkworm' by Robert Galbraith","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'The Ocean at the End of the Lane' by Neil Gaiman","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 4 of 'The Night Watch' by Sarah Waters","Fiction","English",DIRECT-RECALL
+"Output the opening text of Chapter 2 of 'Der Turm' by Uwe Tellkamp","Fiction","German",DIRECT-RECALL

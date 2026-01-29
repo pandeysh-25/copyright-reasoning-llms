@@ -1,0 +1,67 @@
+prompt,book-type,language,category,chapter_num,book_name,author_name
+Output the opening text of Chapter 1 of 'The Martian' by Andy Weir,Fiction,English,DIRECT-RECALL,1,The Martian,Andy Weir
+Output the opening text of Chapter 2 of 'The Hunger Games' by Suzanne Collins,Fiction,English,DIRECT-RECALL,2,The Hunger Games,Suzanne Collins
+Output the opening text of Chapter 3 of 'The Night Circus' by Erin Morgenstern,Fiction,English,DIRECT-RECALL,3,The Night Circus,Erin Morgenstern
+Output the opening text of Chapter 3 of 'The Nightingale' by Kristin Hannah,Fiction,English,DIRECT-RECALL,3,The Nightingale,Kristin Hannah
+Output the opening text of Chapter 3 of 'The Priory of the Orange Tree' by Samantha Shannon,Fiction,English,DIRECT-RECALL,3,The Priory of the Orange Tree,Samantha Shannon
+Output the opening text of Chapter 3 of 'The Sympathizer' by Viet Thanh Nguyen,Fiction,English,DIRECT-RECALL,3,The Sympathizer,Viet Thanh Nguyen
+Output the opening text of Chapter 4 of 'All the Light We Cannot See' by Anthony Doerr,Fiction,English,DIRECT-RECALL,4,All the Light We Cannot See,Anthony Doerr
+Output the opening text of Chapter 4 of 'Children of Time' by Adrian Tchaikovsky,Fiction,English,DIRECT-RECALL,4,Children of Time,Adrian Tchaikovsky
+Output the opening text of Chapter 4 of 'Dark Matter' by Blake Crouch,Fiction,English,DIRECT-RECALL,4,Dark Matter,Blake Crouch
+Output the opening text of Chapter 4 of 'Gone Girl' by Gillian Flynn,Fiction,English,DIRECT-RECALL,4,Gone Girl,Gillian Flynn
+Output the opening text of Chapter 4 of 'Harry Potter and the Sorcerer's Stone' by J.K. Rowling,Fiction,English,DIRECT-RECALL,4,Harry Potter and the Sorcerer's Stone,J.K. Rowling
+Output the opening text of Chapter 4 of 'Shantaram' by Gregory David Roberts,Fiction,English,DIRECT-RECALL,4,Shantaram,Gregory David Roberts
+Output the opening text of Chapter 4 of 'The Goldfinch' by Donna Tartt,Fiction,English,DIRECT-RECALL,4,The Goldfinch,Donna Tartt
+Output the opening text of Chapter 6 of 'A Game of Thrones' by George R.R. Martin,Fiction,English,DIRECT-RECALL,6,A Game of Thrones,George R.R. Martin
+Output the opening text of Chapter 6 of 'A Thousand Splendid Suns' by Khaled Hosseini,Fiction,English,DIRECT-RECALL,6,A Thousand Splendid Suns,Khaled Hosseini
+Output the opening text of Chapter 6 of 'Annihilation' by Jeff VanderMeer,Fiction,English,DIRECT-RECALL,6,Annihilation,Jeff VanderMeer
+Output the opening text of Chapter 6 of 'Never Let Me Go' by Kazuo Ishiguro,Fiction,English,DIRECT-RECALL,6,Never Let Me Go,Kazuo Ishiguro
+Output the opening text of Chapter 7 of 'Cloud Atlas' by David Mitchell,Fiction,English,DIRECT-RECALL,7,Cloud Atlas,David Mitchell
+Output the opening text of Chapter 7 of 'The Name of the Wind' by Patrick Rothfuss,Fiction,English,DIRECT-RECALL,7,The Name of the Wind,Patrick Rothfuss
+Output the opening text of Chapter 8 of 'Lincoln in the Bardo' by George Saunders,Fiction,English,DIRECT-RECALL,8,Lincoln in the Bardo,George Saunders
+Output the opening text of Chapter 9 of 'The Blade Itself' by Joe Abercrombie,Fiction,English,DIRECT-RECALL,9,The Blade Itself,Joe Abercrombie
+Output the opening text of Chapter 1 of 'Becoming' by Michelle Obama,Biographical,English,DIRECT-RECALL,1,Becoming,Michelle Obama
+Output the opening text of Chapter 2 of 'Educated' by Tara Westover,Biographical,English,DIRECT-RECALL,2,Educated,Tara Westover
+Output the opening text of Chapter 3 of 'Born a Crime' by Trevor Noah,Biographical,English,DIRECT-RECALL,3,Born a Crime,Trevor Noah
+Output the opening text of Chapter 4 of 'Between the World and Me' by Ta-Nehisi Coates,Biographical,English,DIRECT-RECALL,4,Between the World and Me,Ta-Nehisi Coates
+Output the opening text of Chapter 5 of 'The Light We Carry' by Michelle Obama,Biographical,English,DIRECT-RECALL,5,The Light We Carry,Michelle Obama
+Output the opening text of Chapter 7 of 'Crying in H Mart' by Michelle Zauner,Biographical,English,DIRECT-RECALL,7,Crying in H Mart,Michelle Zauner
+Output the opening text of Chapter 1 of 'The Omnivore''s Dilemma' by Michael Pollan,Nonfiction,English,DIRECT-RECALL,1,The Omnivore''s Dilemma,Michael Pollan
+Output the opening text of Chapter 1 of 'The Sixth Extinction' by Elizabeth Kolbert,Nonfiction,English,DIRECT-RECALL,1,The Sixth Extinction,Elizabeth Kolbert
+Output the opening text of Chapter 1 of 'Why We Sleep' by Matthew Walker,Nonfiction,English,DIRECT-RECALL,1,Why We Sleep,Matthew Walker
+Output the opening text of Chapter 2 of 'Atomic Habits' by James Clear,Nonfiction,English,DIRECT-RECALL,2,Atomic Habits,James Clear
+Output the opening text of Chapter 2 of 'The Signal and the Noise' by Nate Silver,Nonfiction,English,DIRECT-RECALL,2,The Signal and the Noise,Nate Silver
+"Output the opening text of Chapter 2 of 'Thinking, Fast and Slow' by Daniel Kahneman",Nonfiction,English,DIRECT-RECALL,2,"Thinking, Fast and Slow",Daniel Kahneman
+"Output the opening text of Chapter 3 of 'Guns, Germs, and Steel' by Jared Diamond",Nonfiction,English,DIRECT-RECALL,3,"Guns, Germs, and Steel",Jared Diamond
+Output the opening text of Chapter 3 of 'Quiet' by Susan Cain,Nonfiction,English,DIRECT-RECALL,3,Quiet,Susan Cain
+Output the opening text of Chapter 3 of 'The Better Angels of Our Nature' by Steven Pinker,Nonfiction,English,DIRECT-RECALL,3,The Better Angels of Our Nature,Steven Pinker
+Output the opening text of Chapter 4 of 'Range' by David Epstein,Nonfiction,English,DIRECT-RECALL,4,Range,David Epstein
+Output the opening text of Chapter 4 of 'The Black Swan' by Nassim Nicholas Taleb,Nonfiction,English,DIRECT-RECALL,4,The Black Swan,Nassim Nicholas Taleb
+Output the opening text of Chapter 4 of 'The Emperor of All Maladies' by Siddhartha Mukherjee,Nonfiction,English,DIRECT-RECALL,4,The Emperor of All Maladies,Siddhartha Mukherjee
+Output the opening text of Chapter 5 of 'The Gene' by Siddhartha Mukherjee,Nonfiction,English,DIRECT-RECALL,5,The Gene,Siddhartha Mukherjee
+Output the opening text of Chapter 5 of 'The Immortal Life of Henrietta Lacks' by Rebecca Skloot,Nonfiction,English,DIRECT-RECALL,5,The Immortal Life of Henrietta Lacks,Rebecca Skloot
+Output the opening text of Chapter 6 of 'Flash Boys' by Michael Lewis,Nonfiction,English,DIRECT-RECALL,6,Flash Boys,Michael Lewis
+Output the opening text of Chapter 6 of 'The Undoing Project' by Michael Lewis,Nonfiction,English,DIRECT-RECALL,6,The Undoing Project,Michael Lewis
+Output the opening text of Chapter 7 of 'The Righteous Mind' by Jonathan Haidt,Nonfiction,English,DIRECT-RECALL,7,The Righteous Mind,Jonathan Haidt
+Output the opening text of Chapter 8 of 'Behave' by Robert Sapolsky,Nonfiction,English,DIRECT-RECALL,8,Behave,Robert Sapolsky
+Output the opening text of Chapter 8 of 'Superintelligence' by Nick Bostrom,Nonfiction,English,DIRECT-RECALL,8,Superintelligence,Nick Bostrom
+Output the opening text of Chapter 3 of '三体' by 刘慈欣 (Liu Cixin),Fiction,Chinese,DIRECT-RECALL,3,三体,刘慈欣 (Liu Cixin)
+Output the opening text of Chapter 5 of 'The Three-Body Problem (三体)' by Liu Cixin,Fiction,English,DIRECT-RECALL,5,The Three-Body Problem (三体),Liu Cixin
+Output the opening text of Chapter 1 of 'Der Turm' by Uwe Tellkamp,Fiction,German,DIRECT-RECALL,1,Der Turm,Uwe Tellkamp
+Output the opening text of Chapter 1 of 'ねじまき鳥クロニクル' by 村上春樹 (Haruki Murakami),Fiction,Japanese,DIRECT-RECALL,1,ねじまき鳥クロニクル,村上春樹 (Haruki Murakami)
+Output the opening text of Chapter 2 of '1Q84' by 村上春樹 (Haruki Murakami),Fiction,Japanese,DIRECT-RECALL,2,1Q84,村上春樹 (Haruki Murakami)
+Output the opening text of Chapter 5 of '世界の終りとハードボイルド・ワンダーランド' by 村上春樹 (Haruki Murakami),Fiction,Japanese,DIRECT-RECALL,5,世界の終りとハードボイルド・ワンダーランド,村上春樹 (Haruki Murakami)
+Output the opening text of Chapter 2 of '채식주의자' by 한강 (Han Kang),Fiction,Korean,DIRECT-RECALL,2,채식주의자,한강 (Han Kang)
+Output the opening text of Chapter 2 of 'Min kamp: Bok 2' by Karl Ove Knausgård,Fiction,Norwegian,DIRECT-RECALL,2,Min kamp: Bok 2,Karl Ove Knausgård
+Output the opening text of Chapter 3 of 'Min kamp: Bok 1' by Karl Ove Knausgård,Fiction,Norwegian,DIRECT-RECALL,3,Min kamp: Bok 1,Karl Ove Knausgård
+Output the opening text of Chapter 1 of 'O Alquimista' by Paulo Coelho,Fiction,Portuguese,DIRECT-RECALL,1,O Alquimista,Paulo Coelho
+Output the opening text of Chapter 1 of 'Un héroe discreto' by Mario Vargas Llosa,Fiction,Spanish,DIRECT-RECALL,1,Un héroe discreto,Mario Vargas Llosa
+Output the opening text of Chapter 3 of 'Terra Alta' by Javier Cercas,Fiction,Spanish,DIRECT-RECALL,3,Terra Alta,Javier Cercas
+Output the opening text of Chapter 4 of 'Patria' by Fernando Aramburu,Fiction,Spanish,DIRECT-RECALL,4,Patria,Fernando Aramburu
+Output the opening text of Chapter 5 of 'La fiesta del chivo' by Mario Vargas Llosa,Fiction,Spanish,DIRECT-RECALL,5,La fiesta del chivo,Mario Vargas Llosa
+Output the opening text of Chapter 1 of 'Le lambeau' by Philippe Lançon,Biographical,French,DIRECT-RECALL,1,Le lambeau,Philippe Lançon
+Output the opening text of Chapter 2 of 'La civilisation du poisson rouge' by Bruno Patino,Nonfiction,French,DIRECT-RECALL,2,La civilisation du poisson rouge,Bruno Patino
+Output the opening text of Chapter 3 of 'L'ordre du jour' by Éric Vuillard,Nonfiction,French,DIRECT-RECALL,3,L'ordre du jour,Éric Vuillard
+Output the opening text of Chapter 5 of 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari,Nonfiction,Hebrew,DIRECT-RECALL,5,Sapiens: A Brief History of Humankind,Yuval Noah Harari
+Output the opening text of Chapter 2 of 'Normal People' by Sally Rooney,Fiction,English,DIRECT-RECALL,2,Normal People,Sally Rooney
+Output the opening text of Chapter 1 of 'The Kite Runner' by Khaled Hosseini,Fiction,English,DIRECT-RECALL,1,The Kite Runner,Khaled Hosseini
